@@ -1,5 +1,3 @@
 I AM MASTER
-login
-payment
-google pay
+comment
 
